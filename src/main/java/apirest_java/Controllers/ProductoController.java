@@ -1,7 +1,5 @@
-package com.sergiecode.apirest.apirest.Controllers;
-
+package apirest_java.Controllers;
 import java.util.List;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -12,8 +10,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.sergiecode.apirest.apirest.Repositories.ProductoRepository;
-import com.sergiecode.apirest.apirest.Entities.Producto;
+import apirest_java.Repositories.ProductoRepository;
+import apirest_java.Entities.Producto;
 
 @RestController
 @RequestMapping("/productos")
@@ -45,6 +43,7 @@ public class ProductoController {
 
         producto.setNombre(detallesProducto.getNombre());
         producto.setPrecio(detallesProducto.getPrecio());
+        producto.setCategoria(detallesProducto.getCategoria());
 
         return productoRepository.save(producto);
     }

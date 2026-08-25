@@ -1,4 +1,4 @@
-package com.sergiecode.apirest.apirest.Entities;
+package apirest_java.Entities;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -13,7 +13,16 @@ public class Producto {
     private Long id;
     private String nombre;
     private double precio;
-    
+    private String categoria;
+
+    public String getCategoria() {
+        return categoria;
+    }
+
+    public void setCategoria(String categoria) {
+        this.categoria = categoria;
+    }
+
     public Long getId() {
         return id;
     }

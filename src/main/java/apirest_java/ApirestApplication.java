@@ -1,4 +1,4 @@
-package com.sergiecode.apirest.apirest;
+package apirest_java;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
